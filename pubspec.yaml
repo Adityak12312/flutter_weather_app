@@ -1,0 +1,91 @@
+name: flutter_weather_app
+description: A comprehensive Flutter weather application with forecasts, air quality, and more features.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # HTTP & API
+  dio: ^5.3.2
+  connectivity_plus: ^5.0.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Location Services
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+
+  # Utilities
+  intl: ^0.18.1
+  cached_network_image: ^3.3.0
+  shimmer: ^3.0.0
+  lottie: ^2.7.0
+
+  # Permissions
+  permission_handler: ^11.0.1
+
+  # Charts & Graphs
+  fl_chart: ^0.64.0
+
+  # Date & Time
+  timeago: ^3.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+  # Icons & Launcher
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/weathericons-regular-webfont.ttf
+    - assets/icons/
+
+  fonts:
+    - family: WeatherIcons
+      fonts:
+        - asset: assets/fonts/weathericons-regular-webfont.ttf
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    background_color: "#2196F3"
+    theme_color: "#2196F3"
+  windows:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
